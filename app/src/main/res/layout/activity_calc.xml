@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+
+
+    <ImageButton
+        android:layout_width="55dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/img"
+        android:scaleType="fitCenter"
+        android:layout_marginLeft="12dp"
+        android:background="@color/white"
+        android:id="@+id/tvBack"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ploshad"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/purple"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="40dp"
+            android:layout_gravity="center"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:orientation="vertical"
+        android:background="@color/bg_blue"
+        android:padding="15dp">
+        <Spinner
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="20dp"
+            android:id="@+id/spinnerType"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите кол-во метров"
+            android:inputType="number"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="30dp"
+            android:id="@+id/etMeters"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:id="@+id/btnCalculate"
+            android:text="Рассчитать"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/btn_blue"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Результат"
+            android:textStyle="bold"
+            android:layout_marginLeft="150dp"
+            android:layout_marginTop="30dp"
+            android:id="@+id/res"/>
+    </LinearLayout>
+</LinearLayout>

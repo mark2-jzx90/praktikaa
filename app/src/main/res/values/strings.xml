@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Zuev_MD_01_03</string>
+    <string name="reg">Регистрация</string>
+    <string name="vedite">Введите ваш логин и пароль</string>
+    <string name="Login">Логин</string>
+    <string name="Password">Пароль</string>
+    <string name="vxod">ВОЙТИ</string>
+    <string name="ploshad">Расчёт площади</string>
+</resources>
